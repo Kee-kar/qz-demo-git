@@ -1,0 +1,18 @@
+{
+  "testCaseId": "TC-002",
+  "title": "Confirm booking for seeded Bengaluru property room",
+  "path": "/rooms.html?propertyId=BLR-001",
+  "data": {
+    "propertyId": "BLR-001",
+    "roomName": "Deluxe King Room",
+    "guestName": "Asha Rao",
+    "guestEmail": "asha.rao@example.com",
+    "guestPhone": "+91-9876543210",
+    "checkIn": "2026-12-10",
+    "checkOut": "2026-12-12"
+  },
+  "expected": {
+    "propertyName": "Breezewood Residency Bengaluru",
+    "stayDates": "2026-12-10 to 2026-12-12"
+  }
+}
